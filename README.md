@@ -1,0 +1,33 @@
+# Hi, I'm Kushal Puri 👋
+
+**17 · Class 12 · From a village in Uttar Pradesh, India**
+
+I build AI on **one Android phone**, with no laptop, no coaching and a network that keeps dropping.
+
+---
+
+## 🌾 PURI AI: a Hindi AI assistant for farmers
+
+Farmers ask in Hindi and get answers in Hindi: which crop to sow, why wheat leaves are turning yellow, mustard cost and profit, the Kisan Credit Card, potato blight and more.
+
+- 🔴 **Live:** [puri-ai-new.onrender.com](https://puri-ai-new.onrender.com) *(the first reply can take up to a minute while the server wakes up)*
+- 🎬 **Demo video:** [watch it here](https://raw.githubusercontent.com/KUSHALPURIRI7/Puri-/main/docs/puri-ai-demo.mp4)
+- 💻 **Code:** [KUSHALPURIRI7/Puri-](https://github.com/KUSHALPURIRI7/Puri-)
+
+When the hosting broke, I fixed it and redeployed it myself.
+
+## 📊 Krishi Intelligence
+
+A farm-records platform where farmers enter crops, costs and revenue and see their profit. Built with Java Spring Boot and MySQL.
+[KUSHALPURIRI7/Krishna-intelligence-](https://github.com/KUSHALPURIRI7/Krishna-intelligence-)
+
+## 🛠️ What I work with
+
+Java · Spring Boot · MySQL · Gemini API · OpenAI API · Render · Railway
+
+---
+
+📫 **Press, demos and collaboration:** kushalpuri120@gmail.com
+🐦 **X:** [@kushalpuriri7](https://x.com/kushalpuriri7)
+
+> No coaching. No funding. No team. Just building.
