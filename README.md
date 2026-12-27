@@ -21,6 +21,14 @@ When the hosting broke, I fixed it and redeployed it myself.
 A farm-records platform where farmers enter crops, costs and revenue and see their profit. Built with Java Spring Boot and MySQL.
 [KUSHALPURIRI7/Krishna-intelligence-](https://github.com/KUSHALPURIRI7/Krishna-intelligence-)
 
+## ⚙️ FlowPilot AI
+
+A workflow-automation app: describe a task in plain English, and AI (Google Gemini) turns it into a workflow you can edit in a visual node editor, test with sample data and track in a run history. It also installs as a web app and has an Android app.
+
+- 🔴 **Live:** [flowpilot-ai-selb.onrender.com](https://flowpilot-ai-selb.onrender.com)
+- 🤖 **Android APK:** [download from GitHub Releases](https://github.com/KUSHALPURIRI7/Flowchart-Ai-/releases/latest)
+- 💻 **Code:** [KUSHALPURIRI7/Flowchart-Ai-](https://github.com/KUSHALPURIRI7/Flowchart-Ai-)
+
 ## 🛠️ What I work with
 
 Java · Spring Boot · MySQL · Gemini API · OpenAI API · Render · Railway
