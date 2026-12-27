@@ -31,7 +31,7 @@ A workflow-automation app: describe a task in plain English, and AI (Google Gemi
 
 ## 🛠️ What I work with
 
-Java · Spring Boot · MySQL · Gemini API · OpenAI API · Render · Railway
+Java · Spring Boot · MySQL · Gemini API · Render · Railway
 
 ---
 
