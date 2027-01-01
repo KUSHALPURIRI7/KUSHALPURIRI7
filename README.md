@@ -39,3 +39,5 @@ Java · Spring Boot · MySQL · Gemini API · Render · Railway
 🐦 **X:** [@kushalpuriri7](https://x.com/kushalpuriri7)
 
 > No coaching. No funding. No team. Just building.
+
+- 📊 **[India DPDP Readiness Report 2027](https://kushalpuriri7.github.io/india-dpdp-readiness-report-2027/)** — Independent benchmark of 85 Indian startup privacy policies against the DPDP Act 2023 & Rules 2025 (CC BY 4.0 open data)
