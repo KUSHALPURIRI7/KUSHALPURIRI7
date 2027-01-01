@@ -1,6 +1,8 @@
 # Hi, I'm Kushal Puri 👋
 
-**17 · Class 12 · From a village in Uttar Pradesh, India**
+CiteTrust is a B2B app that drafts security-questionnaire answers from a company's own policies, with a citation behind every answer, and offers a public trust page. https://citetrust-app.cloud.run
+
+**18 · Class 12 · From a village in Uttar Pradesh, India**
 
 I build AI on **one Android phone**, with no laptop, no coaching and a network that keeps dropping.
 
