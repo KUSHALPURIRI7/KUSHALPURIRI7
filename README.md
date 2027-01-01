@@ -20,6 +20,7 @@ I build AI on **one Android phone**, with no laptop, no coaching and a network t
 - 🔌 [CiteTrust Compliance MCP Server](https://github.com/KUSHALPURIRI7/citetrust-mcp) · Open-source MCP server that gives Claude, Cursor and other AI assistants cited policy answers, DPDP and SOC 2 checks (MIT)
 - 🧩 [CiteTrust Questionnaire Helper](https://github.com/KUSHALPURIRI7/citetrust-chrome-extension) · Free Chrome extension that suggests cited security-questionnaire answers from your own policies, entirely in your browser (MIT)
 - 🔎 [CiteTrust Trust Scanner](https://github.com/KUSHALPURIRI7/citetrust-trust-scanner) · Open-source CLI and GitHub Action that scores a company's public trust-readiness signals out of 12 (MIT)
+- 📰 [CiteTrust Press Room](https://kushalpuriri7.github.io/citetrust-press/) — Press releases, research charts and downloadable media kit
 
 ---
 
