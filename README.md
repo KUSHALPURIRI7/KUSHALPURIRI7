@@ -6,6 +6,16 @@ I build AI on **one Android phone**, with no laptop, no coaching and a network t
 
 ---
 
+## 🚀 What I'm building
+
+**[CiteTrust](https://citetrust-app.cloud.run)** drafts answers to security questionnaires with exact quotes from your own policies and flags gaps. It also lets you publish a public Trust Center and offers a free [India DPDP readiness kit](https://citetrust-app.cloud.run/dpdp).
+
+**Free resources:**
+- 📘 [DPDP 2027 checklist and SIG Lite starter](https://github.com/KUSHALPURIRI7/dpdp-2027-and-sig-lite-starter)
+- ✍️ [How to Answer a Security Questionnaire: A Practical Guide for Small SaaS Teams](https://dev.to/kushalpuriri7/how-to-answer-a-security-questionnaire-a-practical-guide-for-small-saas-teams-2e5g)
+
+---
+
 ## 🌾 PURI AI: a Hindi AI assistant for farmers
 
 Farmers ask in Hindi and get answers in Hindi: which crop to sow, why wheat leaves are turning yellow, mustard cost and profit, the Kisan Credit Card, potato blight and more.
