@@ -21,6 +21,7 @@ I build AI on **one Android phone**, with no laptop, no coaching and a network t
 - 🧩 [CiteTrust Questionnaire Helper](https://github.com/KUSHALPURIRI7/citetrust-chrome-extension) · Free Chrome extension that suggests cited security-questionnaire answers from your own policies, entirely in your browser (MIT)
 - 🔎 [CiteTrust Trust Scanner](https://github.com/KUSHALPURIRI7/citetrust-trust-scanner) · Open-source CLI and GitHub Action that scores a company's public trust-readiness signals out of 12 (MIT)
 - 📰 [CiteTrust Press Room](https://kushalpuriri7.github.io/citetrust-press/) — Press releases, research charts and downloadable media kit
+- 🏛️ [CiteTrust Trust Center Kit](https://github.com/KUSHALPURIRI7/trust-center-kit) · Launch a public trust center on GitHub Pages in 5 minutes from one config file (MIT)
 
 ---
 
