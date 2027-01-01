@@ -11,6 +11,7 @@ I build AI on **one Android phone**, with no laptop, no coaching and a network t
 **[CiteTrust](https://citetrust-app.cloud.run)** drafts answers to security questionnaires with exact quotes from your own policies and flags gaps. It also lets you publish a public Trust Center and offers a free [India DPDP readiness kit](https://citetrust-app.cloud.run/dpdp).
 
 **Free resources:**
+- 📚 [Security & Compliance Answer Library](https://kushalpuriri7.github.io/security-compliance-answers/) — 270 guides to security-questionnaire questions across SOC 2, ISO 27001, DPDP, GDPR and HIPAA
 - 📘 [DPDP 2027 checklist and SIG Lite starter](https://github.com/KUSHALPURIRI7/dpdp-2027-and-sig-lite-starter)
 - 🛡️ [Security questionnaire answer templates](https://github.com/KUSHALPURIRI7/security-questionnaire-answer-templates) · [Trust Center page template](https://github.com/KUSHALPURIRI7/trust-center-page-template)
 - ✍️ [How to Answer a Security Questionnaire: A Practical Guide for Small SaaS Teams](https://dev.to/kushalpuriri7/how-to-answer-a-security-questionnaire-a-practical-guide-for-small-saas-teams-2e5g)
