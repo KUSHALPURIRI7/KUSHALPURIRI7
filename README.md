@@ -15,6 +15,7 @@ I build AI on **one Android phone**, with no laptop, no coaching and a network t
 - 🛡️ [Security questionnaire answer templates](https://github.com/KUSHALPURIRI7/security-questionnaire-answer-templates) · [Trust Center page template](https://github.com/KUSHALPURIRI7/trust-center-page-template)
 - ✍️ [How to Answer a Security Questionnaire: A Practical Guide for Small SaaS Teams](https://dev.to/kushalpuriri7/how-to-answer-a-security-questionnaire-a-practical-guide-for-small-saas-teams-2e5g)
 - 🧮 [DPDP Act Penalty & Readiness Calculator](https://kushalpuriri7.github.io/dpdp-penalty-calculator/)
+- ✅ [SOC 2 Readiness Self-Assessment](https://kushalpuriri7.github.io/soc2-readiness-assessment/) · 📝 [DPDP Privacy Notice Generator & Checklist](https://kushalpuriri7.github.io/dpdp-privacy-notice-generator/)
 
 ---
 
