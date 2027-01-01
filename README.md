@@ -22,6 +22,7 @@ I build AI on **one Android phone**, with no laptop, no coaching and a network t
 - 🔎 [CiteTrust Trust Scanner](https://github.com/KUSHALPURIRI7/citetrust-trust-scanner) · Open-source CLI and GitHub Action that scores a company's public trust-readiness signals out of 12 (MIT)
 - 📰 [CiteTrust Press Room](https://kushalpuriri7.github.io/citetrust-press/) — Press releases, research charts and downloadable media kit
 - 🏛️ [CiteTrust Trust Center Kit](https://github.com/KUSHALPURIRI7/trust-center-kit) · Launch a public trust center on GitHub Pages in 5 minutes from one config file (MIT)
+- 📄 [Security Policy Template Library](https://kushalpuriri7.github.io/security-policy-templates/) · 27 free security policy templates for startups, mapped to SOC 2, ISO 27001, GDPR and India DPDP, in Markdown and Word (CC BY 4.0)
 
 ---
 
