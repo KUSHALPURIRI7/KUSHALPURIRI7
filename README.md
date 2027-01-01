@@ -18,6 +18,7 @@ I build AI on **one Android phone**, with no laptop, no coaching and a network t
 - 🧮 [DPDP Act Penalty & Readiness Calculator](https://kushalpuriri7.github.io/dpdp-penalty-calculator/)
 - ✅ [SOC 2 Readiness Self-Assessment](https://kushalpuriri7.github.io/soc2-readiness-assessment/) · 📝 [DPDP Privacy Notice Generator & Checklist](https://kushalpuriri7.github.io/dpdp-privacy-notice-generator/)
 - 🔌 [CiteTrust Compliance MCP Server](https://github.com/KUSHALPURIRI7/citetrust-mcp) · Open-source MCP server that gives Claude, Cursor and other AI assistants cited policy answers, DPDP and SOC 2 checks (MIT)
+- 🧩 [CiteTrust Questionnaire Helper](https://github.com/KUSHALPURIRI7/citetrust-chrome-extension) · Free Chrome extension that suggests cited security-questionnaire answers from your own policies, entirely in your browser (MIT)
 
 ---
 
