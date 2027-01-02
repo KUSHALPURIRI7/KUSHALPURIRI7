@@ -11,6 +11,11 @@ I build AI on **one Android phone**, with no laptop, no coaching and a network t
 ## 🚀 What I'm building
 
 **[CiteTrust](https://citetrust-app.cloud.run)** drafts answers to security questionnaires with exact quotes from your own policies and flags gaps. It also lets you publish a public Trust Center and offers a free [India DPDP readiness kit](https://citetrust-app.cloud.run/dpdp).
+**Open Standards, Benchmarks & Product Demos:**
+- 📒 **Auditor Gap History Ledger (`/app/gaps`):** Tracks every flagged `[GAP]`, timestamp, active policy versions when raised, and closing policy version / reviewer sign-off
+- 🧪 **[QuestionnaireBench v1.0](https://github.com/KUSHALPURIRI7/questionnairebench)** ([HuggingFace Dataset](https://huggingface.co/datasets/4567kp/questionnairebench)) — Open 360-question grounded security questionnaire benchmark with 72 hallucination traps
+- 📜 **[IETF Draft `draft-puri-trust-center-json-00`](https://kushalpuriri7.github.io/trust-center-json-spec/)** — Open `/.well-known/trust-center.json` schema ([live CiteTrust endpoint](https://citetrust-app.cloud.run/.well-known/trust-center.json))
+- 🎥 **Product Videos:** [CiteTrust 16:9 Demo](https://www.youtube.com/watch?v=tpG-2M9qo6s) · [Honest [GAP] Detector Short](https://www.youtube.com/watch?v=lRSMgQPgYcU) · [India DPDP 2027 Short](https://www.youtube.com/watch?v=RL8noO2M48c)
 
 **Free resources:**
 - 🏆 [CiteTrust Trusted 64 (2027)](https://kushalpuriri7.github.io/citetrust-trusted-100/) — 14 Platinum and 50 Gold companies recognized for public trust transparency, with evidence links
